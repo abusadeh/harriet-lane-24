@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <title>Harriet Lane Handbook 24th Edition</title>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes, viewport-fit=cover">
+  <meta name="theme-color" content="#1c4b82">
+
+  <!-- Apple iOS PWA Meta Tags -->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Harriet Lane 24">
+
+  <!-- Web App Manifest -->
+  <link rel="manifest" href="manifest.json">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css?v=24.0.0">
+</head>
+<body>
+
+<div id="app-container">
+
+  <!-- TOP BAR -->
+  <header class="app-header">
+    <div class="header-brand">
+      <div class="brand-badge">24th Ed</div>
+      <div class="title-group">
+        <span class="main-title">Harriet Lane Handbook</span>
+        <span class="sub-title">The Johns Hopkins Hospital • Pediatric Manual</span>
+      </div>
+    </div>
+
+    <div class="top-nav-tabs">
+      <button id="tab-btn-protocols" class="nav-pill active">📖 Handbook</button>
+      <button id="tab-btn-calc" class="nav-pill">⚡ Calculators</button>
+      <button id="tab-btn-emergency" class="nav-pill emergency-pill">🚨 Emergency</button>
+      <button id="tab-btn-pdf" class="nav-pill">📄 PDF Viewer</button>
+    </div>
+  </header>
+
+  <!-- TAB 1: PROTOCOLS & SEARCH -->
+  <main id="screen-protocols" class="screen-view active">
+    <div class="search-section">
+      <div class="search-box-wrapper">
+        <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        <input type="text" id="protocol-search-input" class="search-input" placeholder="Search 1,126+ Topics, Acetaminophen, Asthma, Shock..." autocomplete="off">
+        <button id="clear-search-btn" class="clear-btn" style="display:none;">✕</button>
+      </div>
+
+      <div class="category-scroll-chips" id="category-chips">
+        <!-- Chips injected dynamically -->
+      </div>
+    </div>
+
+    <div id="protocols-content-list" class="content-list-container">
+      <!-- Injected dynamically -->
+    </div>
+  </main>
+
+  <!-- TAB 2: CLINICAL CALCULATORS -->
+  <main id="screen-calculators" class="screen-view">
+    <div class="calc-container">
+
+      <!-- Patient Weight Banner -->
+      <section class="calc-card weight-card">
+        <div class="field-row">
+          <label for="patient-weight">Patient Weight (kg):</label>
+          <div class="input-unit">
+            <input type="number" id="patient-weight" value="12.0" step="0.5" min="0.4" max="100.0">
+            <span class="unit">kg</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Holliday-Segar Maintenance Fluid -->
+      <section class="calc-card">
+        <div class="card-title">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M2 12h20"></path></svg>
+          <span>1. Holliday-Segar Maintenance Fluid Calculator</span>
+        </div>
+        <div class="calc-results-box">
+          <div class="res-item">
+            <span class="res-label">Maintenance Hourly Rate:</span>
+            <span id="res-gir-val" class="res-val highlight">44.0 mL/hr</span>
+            <span class="res-hint">Holliday-Segar 4-2-1 Rule</span>
+          </div>
+          <div class="res-item">
+            <span class="res-label">Total 24-Hour Volume:</span>
+            <span id="res-fluid-val" class="res-val">1056 mL/day</span>
+            <span class="res-hint">Daily Maintenance</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Essential Pediatric Drugs Table -->
+      <section class="calc-card">
+        <div class="card-title">
+          <span>2. Essential Pediatric Formulary & Dosing</span>
+        </div>
+        <div id="drugs-calc-list">
+          <!-- Injected dynamically -->
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- TAB 3: EMERGENCY BUNDLES -->
+  <main id="screen-emergency" class="screen-view">
+    <div class="emergency-container" id="emergency-cards-list">
+      <!-- Injected dynamically -->
+    </div>
+  </main>
+
+  <!-- TAB 4: HIGH-RES PAGE VIEWER -->
+  <main id="screen-pdf" class="screen-view">
+    <div class="pdf-viewer-bar">
+      <button id="pdf-prev-btn" class="ctrl-btn">◀ Previous</button>
+      <div class="pdf-page-indicator" id="pdf-page-indicator">Page 1 of 1550</div>
+      <button id="pdf-jump-btn" class="ctrl-btn jump-btn">Jump Page 🔢</button>
+      <button id="pdf-next-btn" class="ctrl-btn">Next ▶</button>
+    </div>
+    <div class="pdf-image-container">
+      <img id="pdf-page-img" src="pages/page_0.webp" alt="Handbook Page">
+    </div>
+  </main>
+
+</div>
+
+<script src="app.js?v=24.0.0"></script>
+</body>
+</html>
