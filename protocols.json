@@ -1,68 +1,9 @@
 [
   {
-    "id": "the_harriet_lane_handbook",
+    "id": "hl24_ch_1",
     "code": "CH 1",
-    "title": "THE HARRIET LANE HANDBOOK",
-    "category": "Handbook 24th Ed",
-    "pageStart": 2,
-    "pageEnd": 2,
-    "topics": [
-      {
-        "id": "the_harriet_lane_handbook",
-        "title": "THE HARRIET LANE HANDBOOK",
-        "page": 2,
-        "keywords": [
-          "harriet",
-          "lane",
-          "handbook"
-        ]
-      }
-    ]
-  },
-  {
-    "id": "copyrighy_2027",
-    "code": "CH 2",
-    "title": "Copyrighy 2027",
-    "category": "Handbook 24th Ed",
-    "pageStart": 3,
-    "pageEnd": 3,
-    "topics": [
-      {
-        "id": "copyrighy_2027",
-        "title": "Copyrighy 2027",
-        "page": 3,
-        "keywords": [
-          "copyrighy",
-          "2027"
-        ]
-      }
-    ]
-  },
-  {
-    "id": "pediatric_parameters_and_equip",
-    "code": "CH 3",
     "title": "PEDIATRIC PARAMETERS AND EQUIPMENT",
-    "category": "Handbook 24th Ed",
-    "pageStart": 4,
-    "pageEnd": 4,
-    "topics": [
-      {
-        "id": "pediatric_parameters_and_equipment",
-        "title": "PEDIATRIC PARAMETERS AND EQUIPMENT",
-        "page": 4,
-        "keywords": [
-          "pediatric",
-          "parameters",
-          "equipment"
-        ]
-      }
-    ]
-  },
-  {
-    "id": "estimated_blood_pressure_by_ag",
-    "code": "CH 4",
-    "title": "ESTIMATED BLOOD PRESSURE BY AGE",
-    "category": "Handbook 24th Ed",
+    "category": "Harriet Lane 24th Ed",
     "pageStart": 4,
     "pageEnd": 4,
     "topics": [
@@ -75,17 +16,7 @@
           "blood",
           "pressure"
         ]
-      }
-    ]
-  },
-  {
-    "id": "normal_vital_signs_by_age",
-    "code": "CH 5",
-    "title": "NORMAL VITAL SIGNS BY AGE",
-    "category": "Handbook 24th Ed",
-    "pageStart": 4,
-    "pageEnd": 4,
-    "topics": [
+      },
       {
         "id": "normal_vital_signs_by_age",
         "title": "NORMAL VITAL SIGNS BY AGE",
@@ -95,17 +26,7 @@
           "vital",
           "signs"
         ]
-      }
-    ]
-  },
-  {
-    "id": "endotracheal_tube_formulas",
-    "code": "CH 6",
-    "title": "ENDOTRACHEAL TUBE FORMULAS",
-    "category": "Handbook 24th Ed",
-    "pageStart": 4,
-    "pageEnd": 4,
-    "topics": [
+      },
       {
         "id": "endotracheal_tube_formulas",
         "title": "ENDOTRACHEAL TUBE FORMULAS",
@@ -119,30 +40,11 @@
     ]
   },
   {
-    "id": "resuscitation_medications",
-    "code": "CH 7",
+    "id": "hl24_ch_2",
+    "code": "CH 2",
     "title": "RESUSCITATION MEDICATIONS",
-    "category": "Handbook 24th Ed",
+    "category": "Harriet Lane 24th Ed",
     "pageStart": 5,
-    "pageEnd": 5,
-    "topics": [
-      {
-        "id": "resuscitation_medications",
-        "title": "RESUSCITATION MEDICATIONS",
-        "page": 5,
-        "keywords": [
-          "resuscitation",
-          "medications"
-        ]
-      }
-    ]
-  },
-  {
-    "id": "pediatric_bls_for_healthcare_p",
-    "code": "CH 8",
-    "title": "Pediatric BLS for Healthcare Providers",
-    "category": "Handbook 24th Ed",
-    "pageStart": 7,
     "pageEnd": 7,
     "topics": [
       {
@@ -158,42 +60,22 @@
     ]
   },
   {
-    "id": "contents",
-    "code": "CH 9",
+    "id": "hl24_ch_3",
+    "code": "CH 3",
     "title": "CONTENTS",
-    "category": "Handbook 24th Ed",
+    "category": "Harriet Lane 24th Ed",
     "pageStart": 14,
     "pageEnd": 14,
-    "topics": [
-      {
-        "id": "contents",
-        "title": "CONTENTS",
-        "page": 14,
-        "keywords": [
-          "contents"
-        ]
-      }
-    ]
+    "topics": []
   },
   {
-    "id": "1_emergency_and_critical_care_",
-    "code": "CH 10",
+    "id": "hl24_ch_4",
+    "code": "CH 4",
     "title": "1 Emergency and Critical Care Management",
-    "category": "Handbook 24th Ed",
+    "category": "Harriet Lane 24th Ed",
     "pageStart": 20,
     "pageEnd": 54,
     "topics": [
-      {
-        "id": "1_emergency_and_critical_care_management",
-        "title": "1 Emergency and Critical Care Management",
-        "page": 20,
-        "keywords": [
-          "emergency",
-          "critical",
-          "care",
-          "management"
-        ]
-      },
       {
         "id": "i__approach_to_the_unresponsive_child",
         "title": "I. APPROACH TO THE UNRESPONSIVE CHILD",
@@ -328,22 +210,13 @@
     ]
   },
   {
-    "id": "2_traumatic_injuries",
-    "code": "CH 11",
+    "id": "hl24_ch_5",
+    "code": "CH 5",
     "title": "2 Traumatic Injuries",
-    "category": "Handbook 24th Ed",
+    "category": "Harriet Lane 24th Ed",
     "pageStart": 58,
     "pageEnd": 92,
     "topics": [
-      {
-        "id": "2_traumatic_injuries",
-        "title": "2 Traumatic Injuries",
-        "page": 58,
-        "keywords": [
-          "traumatic",
-          "injuries"
-        ]
-      },
       {
         "id": "i__components_of_the_trauma_assessment",
         "title": "I. COMPONENTS OF THE TRAUMA ASSESSMENT",
@@ -508,21 +381,13 @@
     ]
   },
   {
-    "id": "3_toxicology",
-    "code": "CH 12",
+    "id": "hl24_ch_6",
+    "code": "CH 6",
     "title": "3 Toxicology",
-    "category": "Handbook 24th Ed",
+    "category": "Harriet Lane 24th Ed",
     "pageStart": 96,
     "pageEnd": 110,
     "topics": [
-      {
-        "id": "3_toxicology",
-        "title": "3 Toxicology",
-        "page": 96,
-        "keywords": [
-          "toxicology"
-        ]
-      },
       {
         "id": "i__initial_evaluation",
         "title": "I. INITIAL EVALUATION",
@@ -624,21 +489,13 @@
     ]
   },
   {
-    "id": "4_procedures",
-    "code": "CH 13",
+    "id": "hl24_ch_7",
+    "code": "CH 7",
     "title": "4 Procedures",
-    "category": "Handbook 24th Ed",
+    "category": "Harriet Lane 24th Ed",
     "pageStart": 111,
     "pageEnd": 153,
     "topics": [
-      {
-        "id": "4_procedures",
-        "title": "4 Procedures",
-        "page": 111,
-        "keywords": [
-          "procedures"
-        ]
-      },
       {
         "id": "i__general_guidelines",
         "title": "I. GENERAL GUIDELINES",
@@ -1001,22 +858,13 @@
     ]
   },
   {
-    "id": "5_adolescent_medicine",
-    "code": "CH 14",
+    "id": "hl24_ch_8",
+    "code": "CH 8",
     "title": "5 Adolescent Medicine",
-    "category": "Handbook 24th Ed",
+    "category": "Harriet Lane 24th Ed",
     "pageStart": 157,
     "pageEnd": 187,
     "topics": [
-      {
-        "id": "5_adolescent_medicine",
-        "title": "5 Adolescent Medicine",
-        "page": 157,
-        "keywords": [
-          "adolescent",
-          "medicine"
-        ]
-      },
       {
         "id": "i__theory_of_adolescence_introduction",
         "title": "I. THEORY OF ADOLESCENCE/INTRODUCTION",
@@ -1086,23 +934,13 @@
     ]
   },
   {
-    "id": "6_analgesia_and_procedural_sed",
-    "code": "CH 15",
+    "id": "hl24_ch_9",
+    "code": "CH 9",
     "title": "6 Analgesia and Procedural Sedation",
-    "category": "Handbook 24th Ed",
+    "category": "Harriet Lane 24th Ed",
     "pageStart": 193,
     "pageEnd": 217,
     "topics": [
-      {
-        "id": "6_analgesia_and_procedural_sedation",
-        "title": "6 Analgesia and Procedural Sedation",
-        "page": 193,
-        "keywords": [
-          "analgesia",
-          "procedural",
-          "sedation"
-        ]
-      },
       {
         "id": "i__types_of_pain",
         "title": "I. TYPES OF PAIN",
@@ -1176,21 +1014,13 @@
     ]
   },
   {
-    "id": "7_cardiology",
-    "code": "CH 16",
+    "id": "hl24_ch_10",
+    "code": "CH 10",
     "title": "7 Cardiology",
-    "category": "Handbook 24th Ed",
+    "category": "Harriet Lane 24th Ed",
     "pageStart": 220,
     "pageEnd": 266,
     "topics": [
-      {
-        "id": "7_cardiology",
-        "title": "7 Cardiology",
-        "page": 220,
-        "keywords": [
-          "cardiology"
-        ]
-      },
       {
         "id": "i__physical_examination",
         "title": "I. PHYSICAL EXAMINATION",
@@ -1440,21 +1270,13 @@
     ]
   },
   {
-    "id": "8_dermatology",
-    "code": "CH 17",
+    "id": "hl24_ch_11",
+    "code": "CH 11",
     "title": "8 Dermatology",
-    "category": "Handbook 24th Ed",
+    "category": "Harriet Lane 24th Ed",
     "pageStart": 270,
     "pageEnd": 331,
     "topics": [
-      {
-        "id": "8_dermatology",
-        "title": "8 Dermatology",
-        "page": 270,
-        "keywords": [
-          "dermatology"
-        ]
-      },
       {
         "id": "i__evaluation_and_clinical_descriptions_",
         "title": "I. EVALUATION AND CLINICAL DESCRIPTIONS OF SKIN FINDINGS",
@@ -1950,23 +1772,13 @@
     ]
   },
   {
-    "id": "9_developmental_and_behavioral",
-    "code": "CH 18",
+    "id": "hl24_ch_12",
+    "code": "CH 12",
     "title": "9 Developmental and Behavioral Disorders",
-    "category": "Handbook 24th Ed",
+    "category": "Harriet Lane 24th Ed",
     "pageStart": 336,
     "pageEnd": 362,
     "topics": [
-      {
-        "id": "9_developmental_and_behavioral_disorders",
-        "title": "9 Developmental and Behavioral Disorders",
-        "page": 336,
-        "keywords": [
-          "developmental",
-          "behavioral",
-          "disorders"
-        ]
-      },
       {
         "id": "i__developmental_skills",
         "title": "I. DEVELOPMENTAL SKILLS",
@@ -2250,21 +2062,13 @@
     ]
   },
   {
-    "id": "10_endocrinology",
-    "code": "CH 19",
+    "id": "hl24_ch_13",
+    "code": "CH 13",
     "title": "10 Endocrinology",
-    "category": "Handbook 24th Ed",
+    "category": "Harriet Lane 24th Ed",
     "pageStart": 365,
     "pageEnd": 409,
     "topics": [
-      {
-        "id": "10_endocrinology",
-        "title": "10 Endocrinology",
-        "page": 365,
-        "keywords": [
-          "endocrinology"
-        ]
-      },
       {
         "id": "i__diabetes_mellitus__dm_",
         "title": "I. DIABETES MELLITUS (DM)",
@@ -2459,22 +2263,13 @@
     ]
   },
   {
-    "id": "11_fluids_and_electrolytes",
-    "code": "CH 20",
+    "id": "hl24_ch_14",
+    "code": "CH 14",
     "title": "11 Fluids and Electrolytes",
-    "category": "Handbook 24th Ed",
+    "category": "Harriet Lane 24th Ed",
     "pageStart": 413,
     "pageEnd": 439,
     "topics": [
-      {
-        "id": "11_fluids_and_electrolytes",
-        "title": "11 Fluids and Electrolytes",
-        "page": 413,
-        "keywords": [
-          "fluids",
-          "electrolytes"
-        ]
-      },
       {
         "id": "i__introduction",
         "title": "I. INTRODUCTION",
@@ -2713,21 +2508,13 @@
     ]
   },
   {
-    "id": "12_gastroenterology",
-    "code": "CH 21",
+    "id": "hl24_ch_15",
+    "code": "CH 15",
     "title": "12 Gastroenterology",
-    "category": "Handbook 24th Ed",
+    "category": "Harriet Lane 24th Ed",
     "pageStart": 443,
     "pageEnd": 464,
     "topics": [
-      {
-        "id": "12_gastroenterology",
-        "title": "12 Gastroenterology",
-        "page": 443,
-        "keywords": [
-          "gastroenterology"
-        ]
-      },
       {
         "id": "i__gastrointestinal_emergencies",
         "title": "I. GASTROINTESTINAL EMERGENCIES",
@@ -2922,24 +2709,13 @@
     ]
   },
   {
-    "id": "13_genetics__clinical_and_bioc",
-    "code": "CH 22",
+    "id": "hl24_ch_16",
+    "code": "CH 16",
     "title": "13 Genetics: Clinical and Biochemical Genetics",
-    "category": "Handbook 24th Ed",
+    "category": "Harriet Lane 24th Ed",
     "pageStart": 467,
     "pageEnd": 496,
     "topics": [
-      {
-        "id": "13_genetics__clinical_and_biochemical_ge",
-        "title": "13 Genetics: Clinical and Biochemical Genetics",
-        "page": 467,
-        "keywords": [
-          "genetics",
-          "clinical",
-          "biochemical",
-          "genetics"
-        ]
-      },
       {
         "id": "i__metabolism",
         "title": "I. METABOLISM",
@@ -3156,21 +2932,13 @@
     ]
   },
   {
-    "id": "14_hematology",
-    "code": "CH 23",
+    "id": "hl24_ch_17",
+    "code": "CH 17",
     "title": "14 Hematology",
-    "category": "Handbook 24th Ed",
+    "category": "Harriet Lane 24th Ed",
     "pageStart": 501,
     "pageEnd": 550,
     "topics": [
-      {
-        "id": "14_hematology",
-        "title": "14 Hematology",
-        "page": 501,
-        "keywords": [
-          "hematology"
-        ]
-      },
       {
         "id": "i__anemia",
         "title": "I. ANEMIA",
@@ -3309,22 +3077,13 @@
     ]
   },
   {
-    "id": "15_immunology_and_allergy",
-    "code": "CH 24",
+    "id": "hl24_ch_18",
+    "code": "CH 18",
     "title": "15 Immunology and Allergy",
-    "category": "Handbook 24th Ed",
+    "category": "Harriet Lane 24th Ed",
     "pageStart": 553,
     "pageEnd": 567,
     "topics": [
-      {
-        "id": "15_immunology_and_allergy",
-        "title": "15 Immunology and Allergy",
-        "page": 553,
-        "keywords": [
-          "immunology",
-          "allergy"
-        ]
-      },
       {
         "id": "i__allergic_rhiniti",
         "title": "I. ALLERGIC RHINITI",
@@ -3390,21 +3149,13 @@
     ]
   },
   {
-    "id": "16_immunoprophylaxis",
-    "code": "CH 25",
+    "id": "hl24_ch_19",
+    "code": "CH 19",
     "title": "16 Immunoprophylaxis",
-    "category": "Handbook 24th Ed",
+    "category": "Harriet Lane 24th Ed",
     "pageStart": 571,
     "pageEnd": 611,
     "topics": [
-      {
-        "id": "16_immunoprophylaxis",
-        "title": "16 Immunoprophylaxis",
-        "page": 571,
-        "keywords": [
-          "immunoprophylaxis"
-        ]
-      },
       {
         "id": "i__common_types_of_active_and_passive_im",
         "title": "I. COMMON TYPES OF ACTIVE AND PASSIVE IMMUNIZATIONSADMINISTERED TO CHILDREN",
@@ -3616,23 +3367,13 @@
     ]
   },
   {
-    "id": "17_microbiology_and_infectious",
-    "code": "CH 26",
+    "id": "hl24_ch_20",
+    "code": "CH 20",
     "title": "17 Microbiology and Infectious Disease",
-    "category": "Handbook 24th Ed",
+    "category": "Harriet Lane 24th Ed",
     "pageStart": 618,
     "pageEnd": 680,
     "topics": [
-      {
-        "id": "17_microbiology_and_infectious_disease",
-        "title": "17 Microbiology and Infectious Disease",
-        "page": 618,
-        "keywords": [
-          "microbiology",
-          "infectious",
-          "disease"
-        ]
-      },
       {
         "id": "i__common_neonatal_and_pediatric_infecti",
         "title": "I. COMMON NEONATAL AND PEDIATRIC INFECTIONS: GUIDELINES FORDIAGNOSIS AND INITIAL MANAGEMENT",
@@ -3845,21 +3586,13 @@
     ]
   },
   {
-    "id": "18_neonatology",
-    "code": "CH 27",
+    "id": "hl24_ch_21",
+    "code": "CH 21",
     "title": "18 Neonatology",
-    "category": "Handbook 24th Ed",
+    "category": "Harriet Lane 24th Ed",
     "pageStart": 686,
     "pageEnd": 725,
     "topics": [
-      {
-        "id": "18_neonatology",
-        "title": "18 Neonatology",
-        "page": 686,
-        "keywords": [
-          "neonatology"
-        ]
-      },
       {
         "id": "i__newborn_resuscitation",
         "title": "I. NEWBORN RESUSCITATION",
@@ -4248,21 +3981,13 @@
     ]
   },
   {
-    "id": "19_nephrology",
-    "code": "CH 28",
+    "id": "hl24_ch_22",
+    "code": "CH 22",
     "title": "19 Nephrology",
-    "category": "Handbook 24th Ed",
+    "category": "Harriet Lane 24th Ed",
     "pageStart": 728,
     "pageEnd": 772,
     "topics": [
-      {
-        "id": "19_nephrology",
-        "title": "19 Nephrology",
-        "page": 728,
-        "keywords": [
-          "nephrology"
-        ]
-      },
       {
         "id": "i__urinalysis",
         "title": "I. URINALYSIS",
@@ -4494,21 +4219,13 @@
     ]
   },
   {
-    "id": "20_neurology",
-    "code": "CH 29",
+    "id": "hl24_ch_23",
+    "code": "CH 23",
     "title": "20 Neurology",
-    "category": "Handbook 24th Ed",
+    "category": "Harriet Lane 24th Ed",
     "pageStart": 776,
     "pageEnd": 811,
     "topics": [
-      {
-        "id": "20_neurology",
-        "title": "20 Neurology",
-        "page": 776,
-        "keywords": [
-          "neurology"
-        ]
-      },
       {
         "id": "i__neurologic_examination",
         "title": "I. NEUROLOGIC EXAMINATION",
@@ -4665,22 +4382,13 @@
     ]
   },
   {
-    "id": "21_nutrition_and_growth",
-    "code": "CH 30",
+    "id": "hl24_ch_24",
+    "code": "CH 24",
     "title": "21 Nutrition and Growth",
-    "category": "Handbook 24th Ed",
+    "category": "Harriet Lane 24th Ed",
     "pageStart": 815,
     "pageEnd": 843,
     "topics": [
-      {
-        "id": "21_nutrition_and_growth",
-        "title": "21 Nutrition and Growth",
-        "page": 815,
-        "keywords": [
-          "nutrition",
-          "growth"
-        ]
-      },
       {
         "id": "i__assessment_of_growth",
         "title": "I. ASSESSMENT OF GROWTH",
@@ -4764,21 +4472,13 @@
     ]
   },
   {
-    "id": "22_oncology",
-    "code": "CH 31",
+    "id": "hl24_ch_25",
+    "code": "CH 25",
     "title": "22 Oncology",
-    "category": "Handbook 24th Ed",
+    "category": "Harriet Lane 24th Ed",
     "pageStart": 847,
     "pageEnd": 872,
     "topics": [
-      {
-        "id": "22_oncology",
-        "title": "22 Oncology",
-        "page": 847,
-        "keywords": [
-          "oncology"
-        ]
-      },
       {
         "id": "i__red_flags_for_malignancy",
         "title": "I. RED FLAGS FOR MALIGNANCY",
@@ -5063,24 +4763,13 @@
     ]
   },
   {
-    "id": "23_palliative_medicine_and_com",
-    "code": "CH 32",
+    "id": "hl24_ch_26",
+    "code": "CH 26",
     "title": "23 Palliative Medicine and Complex Care",
-    "category": "Handbook 24th Ed",
+    "category": "Harriet Lane 24th Ed",
     "pageStart": 875,
     "pageEnd": 886,
     "topics": [
-      {
-        "id": "23_palliative_medicine_and_complex_care",
-        "title": "23 Palliative Medicine and Complex Care",
-        "page": 875,
-        "keywords": [
-          "palliative",
-          "medicine",
-          "complex",
-          "care"
-        ]
-      },
       {
         "id": "i__introduction_to_hospice_and_palliativ",
         "title": "I. INTRODUCTION TO HOSPICE AND PALLIATIVE MEDICINE",
@@ -5191,21 +4880,13 @@
     ]
   },
   {
-    "id": "24_psychiatry",
-    "code": "CH 33",
+    "id": "hl24_ch_27",
+    "code": "CH 27",
     "title": "24 Psychiatry",
-    "category": "Handbook 24th Ed",
+    "category": "Harriet Lane 24th Ed",
     "pageStart": 889,
-    "pageEnd": 889,
+    "pageEnd": 905,
     "topics": [
-      {
-        "id": "24_psychiatry",
-        "title": "24 Psychiatry",
-        "page": 889,
-        "keywords": [
-          "psychiatry"
-        ]
-      },
       {
         "id": "i__overview",
         "title": "I. OVERVIEW",
@@ -5213,17 +4894,7 @@
         "keywords": [
           "overview"
         ]
-      }
-    ]
-  },
-  {
-    "id": "ii__postpartum_perinatal_depre",
-    "code": "CH 34",
-    "title": "II. POSTPARTUM/PERINATAL DEPRESSION",
-    "category": "Handbook 24th Ed",
-    "pageStart": 889,
-    "pageEnd": 905,
-    "topics": [
+      },
       {
         "id": "ii__postpartum_perinatal_depression",
         "title": "II. POSTPARTUM/PERINATAL DEPRESSION",
@@ -5338,23 +5009,13 @@
     ]
   },
   {
-    "id": "25_pulmonology_and_sleep_medic",
-    "code": "CH 35",
+    "id": "hl24_ch_28",
+    "code": "CH 28",
     "title": "25 Pulmonology and Sleep Medicine",
-    "category": "Handbook 24th Ed",
+    "category": "Harriet Lane 24th Ed",
     "pageStart": 908,
     "pageEnd": 936,
     "topics": [
-      {
-        "id": "25_pulmonology_and_sleep_medicine",
-        "title": "25 Pulmonology and Sleep Medicine",
-        "page": 908,
-        "keywords": [
-          "pulmonology",
-          "sleep",
-          "medicine"
-        ]
-      },
       {
         "id": "i__evaluation_of_pulmonary_gas_exchange",
         "title": "I. EVALUATION OF PULMONARY GAS EXCHANGE",
@@ -5462,21 +5123,13 @@
     ]
   },
   {
-    "id": "26_radiology",
-    "code": "CH 36",
+    "id": "hl24_ch_29",
+    "code": "CH 29",
     "title": "26 Radiology",
-    "category": "Handbook 24th Ed",
+    "category": "Harriet Lane 24th Ed",
     "pageStart": 940,
     "pageEnd": 984,
     "topics": [
-      {
-        "id": "26_radiology",
-        "title": "26 Radiology",
-        "page": 940,
-        "keywords": [
-          "radiology"
-        ]
-      },
       {
         "id": "i__general_pediatric_principles",
         "title": "I. GENERAL PEDIATRIC PRINCIPLES",
@@ -5747,21 +5400,13 @@
     ]
   },
   {
-    "id": "27_rheumatology",
-    "code": "CH 37",
+    "id": "hl24_ch_30",
+    "code": "CH 30",
     "title": "27 Rheumatology",
-    "category": "Handbook 24th Ed",
+    "category": "Harriet Lane 24th Ed",
     "pageStart": 985,
     "pageEnd": 1007,
     "topics": [
-      {
-        "id": "27_rheumatology",
-        "title": "27 Rheumatology",
-        "page": 985,
-        "keywords": [
-          "rheumatology"
-        ]
-      },
       {
         "id": "i__brief_overview_of_clinical_characteri",
         "title": "I. BRIEF OVERVIEW OF CLINICAL CHARACTERISTICS OFRHEUMATOLOGIC DISEASES",
@@ -5983,22 +5628,13 @@
     ]
   },
   {
-    "id": "28_vulnerable_populations",
-    "code": "CH 38",
+    "id": "hl24_ch_31",
+    "code": "CH 31",
     "title": "28 Vulnerable Populations",
-    "category": "Handbook 24th Ed",
+    "category": "Harriet Lane 24th Ed",
     "pageStart": 1012,
     "pageEnd": 1026,
     "topics": [
-      {
-        "id": "28_vulnerable_populations",
-        "title": "28 Vulnerable Populations",
-        "page": 1012,
-        "keywords": [
-          "vulnerable",
-          "populations"
-        ]
-      },
       {
         "id": "i__immigrant_health",
         "title": "I. IMMIGRANT HEALTH",
@@ -6049,24 +5685,13 @@
     ]
   },
   {
-    "id": "29_blood_chemistry_and_body_fl",
-    "code": "CH 39",
+    "id": "hl24_ch_32",
+    "code": "CH 32",
     "title": "29 Blood Chemistry and Body Fluids",
-    "category": "Handbook 24th Ed",
+    "category": "Harriet Lane 24th Ed",
     "pageStart": 1029,
     "pageEnd": 1042,
     "topics": [
-      {
-        "id": "29_blood_chemistry_and_body_fluids",
-        "title": "29 Blood Chemistry and Body Fluids",
-        "page": 1029,
-        "keywords": [
-          "blood",
-          "chemistry",
-          "body",
-          "fluids"
-        ]
-      },
       {
         "id": "i__reference_values",
         "title": "I. REFERENCE VALUES",
@@ -6203,24 +5828,13 @@
     ]
   },
   {
-    "id": "30_biostatistics_and_evidence_",
-    "code": "CH 40",
+    "id": "hl24_ch_33",
+    "code": "CH 33",
     "title": "30 Biostatistics and Evidence-Based Medicine",
-    "category": "Handbook 24th Ed",
+    "category": "Harriet Lane 24th Ed",
     "pageStart": 1044,
     "pageEnd": 1055,
     "topics": [
-      {
-        "id": "30_biostatistics_and_evidence_based_medi",
-        "title": "30 Biostatistics and Evidence-Based Medicine",
-        "page": 1044,
-        "keywords": [
-          "biostatistics",
-          "evidence",
-          "based",
-          "medicine"
-        ]
-      },
       {
         "id": "i__biostatistics_and_evidence_based_medi",
         "title": "I. BIOSTATISTICS AND EVIDENCE-BASED MEDICINE",
@@ -6260,22 +5874,13 @@
     ]
   },
   {
-    "id": "31_drug_dosages",
-    "code": "CH 41",
+    "id": "hl24_ch_34",
+    "code": "CH 34",
     "title": "31 Drug Dosages",
-    "category": "Handbook 24th Ed",
+    "category": "Harriet Lane 24th Ed",
     "pageStart": 1057,
     "pageEnd": 1530,
     "topics": [
-      {
-        "id": "31_drug_dosages",
-        "title": "31 Drug Dosages",
-        "page": 1057,
-        "keywords": [
-          "drug",
-          "dosages"
-        ]
-      },
       {
         "id": "i__note_to_reader",
         "title": "I. NOTE TO READER",
@@ -10407,23 +10012,13 @@
     ]
   },
   {
-    "id": "32_drugs_in_kidney_failure",
-    "code": "CH 42",
+    "id": "hl24_ch_35",
+    "code": "CH 35",
     "title": "32 Drugs in Kidney Failure",
-    "category": "Handbook 24th Ed",
+    "category": "Harriet Lane 24th Ed",
     "pageStart": 1531,
     "pageEnd": 1544,
     "topics": [
-      {
-        "id": "32_drugs_in_kidney_failure",
-        "title": "32 Drugs in Kidney Failure",
-        "page": 1531,
-        "keywords": [
-          "drugs",
-          "kidney",
-          "failure"
-        ]
-      },
       {
         "id": "i__dose_adjustment_methods",
         "title": "I. DOSE ADJUSTMENT METHODS",
